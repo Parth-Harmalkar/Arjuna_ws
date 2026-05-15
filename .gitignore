@@ -9,3 +9,6 @@ __pycache__/
 
 # Packages
 src/sllidar_ros2/
+
+# Git token
+gitToken.txt
