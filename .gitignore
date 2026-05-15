@@ -9,6 +9,8 @@ __pycache__/
 
 # Packages
 src/sllidar_ros2/
+src/bno055/
 
 # Git token
 gitToken.txt
+.~lock*
