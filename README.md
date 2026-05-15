@@ -37,7 +37,15 @@ Clone the BNO055 IMU driver:
 git clone https://github.com/flynneva/bno055.git
 ```
 
-### 4. Build the workspace
+### 4. Install additional dependencies
+
+Install I2C tools and Python SMBus library for the ultrasonic package:
+
+```bash
+sudo apt install python3-smbus2 i2c-tools
+```
+
+### 5. Build the workspace
 
 Return to the workspace root:
 
@@ -51,7 +59,7 @@ Build:
 colcon build --symlink-install
 ```
 
-### 5. Source the workspace
+### 6. Source the workspace
 
 ```bash
 source install/setup.bash
@@ -61,6 +69,13 @@ source install/setup.bash
 
 - `sensor_imu` → IMU integration and visualization
 - `sensor_lidar` → LiDAR integration
+- `sensor_ultrasonic` → Ultrasonic sensor integration using I2C and ROS Range messages
 - `ros2_basics` → ROS 2 learning examples
 - `sllidar_ros2` → Slamtec LiDAR driver
 - `bno055` → BNO055 IMU driver
+
+````bash
+
+
+```text
+````
