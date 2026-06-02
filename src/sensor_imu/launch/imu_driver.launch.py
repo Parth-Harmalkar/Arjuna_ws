@@ -8,9 +8,9 @@ def generate_launch_description():
         [
             # BNO055 Driver
             Node(
-                package="bno055",
-                executable="bno055",
-                name="bno055_driver",
+                package="imu_bno055",
+                executable="bno055_i2c_node",
+                name="bno055_i2c_node",
                 output="screen",
             ),
             # Static TF

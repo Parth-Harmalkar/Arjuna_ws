@@ -16,7 +16,7 @@ class UltrasonicNode(Node):
         self.pub_left = self.create_publisher(Range, "/ultrasonic_left", 10)
         self.pub_right = self.create_publisher(Range, "ultrasonic_right", 10)
 
-        self.bus_num = 1
+        self.bus_num = 7
         self.addr = 0x08
 
         try:

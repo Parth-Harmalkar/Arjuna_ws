@@ -1,0 +1,22 @@
+{
+    "ROS2.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/home/pixel/arjuna_ws/install/trial_pkg/lib/python3.12/site-packages",
+        "/home/pixel/arjuna_ws/build/teleop",
+        "/home/pixel/arjuna_ws/install/teleop/lib/python3.12/site-packages",
+        "/home/pixel/arjuna_ws/build/sensor_ultrasonic",
+        "/home/pixel/arjuna_ws/install/sensor_ultrasonic/lib/python3.12/site-packages",
+        "/home/pixel/arjuna_ws/build/sensor_lidar",
+        "/home/pixel/arjuna_ws/install/sensor_lidar/lib/python3.12/site-packages",
+        "/home/pixel/arjuna_ws/build/sensor_imu",
+        "/home/pixel/arjuna_ws/install/sensor_imu/lib/python3.12/site-packages",
+        "/home/pixel/arjuna_ws/build/sensor_camera",
+        "/home/pixel/arjuna_ws/install/sensor_camera/lib/python3.12/site-packages",
+        "/home/pixel/arjuna_ws/build/ros2_basics",
+        "/home/pixel/arjuna_ws/install/ros2_basics/lib/python3.12/site-packages",
+        "/home/pixel/arjuna_ws/build/bno055",
+        "/home/pixel/arjuna_ws/install/bno055/lib/python3.12/site-packages",
+        "/home/pixel/trial_ws/install/lidar_playground/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+}
