@@ -50,7 +50,7 @@ class WheelOdometry(Node):
             10
         )
         
-        self.timer = self.create_timer(0.05, self.updat_odometry)
+        self.timer = self.create_timer(0.05, self.update_odometry)
         
         self.get_logger().info("Wheel Odometry Started.")
         
@@ -80,13 +80,17 @@ class WheelOdometry(Node):
         delta_theta = (right_distance - left_distance) / self.wheel_separation
         
         self.theta += delta_theta
+        self.theta = math.atan2(
+            math.sin(self.theta),
+            math.cos(self.theta)
+        )
         
         self.x += (
-            delta_distance * math.cos(self.theta)
+            delta_distance * math.cos(self.theta + delta_theta / 2.0)
         )
         
         self.y += (
-            delta_distance * math.sin(self.theta)
+            delta_distance * math.sin(self.theta + delta_theta / 2.0)
         )
         
         self.get_logger().info(
